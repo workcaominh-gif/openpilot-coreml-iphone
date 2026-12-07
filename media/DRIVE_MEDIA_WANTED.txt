@@ -1,0 +1,1 @@
+# none: the demo is rendered locally from a comma2k19 clip with the ONNX model; the cloud-drive index (7 Dec 2026) has ribbon videos only from the multi-head model, not from openpilot

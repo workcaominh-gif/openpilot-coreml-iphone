@@ -1,0 +1,7 @@
+# Demo + tests (versions as run on 7 Dec 2026, Python 3.10, macOS arm64)
+numpy==1.26.4
+opencv-python==4.7.0
+onnxruntime==1.23.2
+pytest==9.1.1
+# Conversion only (export_coreml.py); NOT installed when the demo was rendered, so the conversion was not re-run for this release
+# coremltools, onnx, onnx2torch, torch  (versions used originally: not recorded)

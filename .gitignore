@@ -1,0 +1,12 @@
+release/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.mlpackage
+*.mlmodelc
+*.onnx
+__pycache__/
+.venv/
+.pytest_cache/
+media/demo_rerun.mp4

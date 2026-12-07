@@ -4,7 +4,11 @@ How comma.ai's openpilot driving-vision model (v0.11.0, MIT) was converted from 
 
 ## Demo
 
-![openpilot lanes, road edges, blue ribbon and lead distance on a comma2k19 clip](media/demo.gif)
+<!-- inline-videos -->
+**Demo** ([full-quality file](media/demo.mp4))
+
+https://github.com/user-attachments/assets/e51dc900-8377-47ab-b73b-5799fc3310bb
+
 
 [media/demo.mp4](media/demo.mp4): 12 seconds of one comma2k19 highway segment (US, daytime), rendered by `scripts/render_demo.py` with the original `driving_vision.onnx` on CPU. Red = road edges, white = lane lines (brighter = surer), blue = ribbon between the two lane lines of our lane, ending at the lead with the number being the lead distance. In this clip the model's lead probability stayed above 0.5 for all 240 frames and its lead distance ran from 20.4 m to 78.1 m (`results/demo_frames.json`). This is the ONNX model on a Mac, not the Core ML model on a phone.
 
